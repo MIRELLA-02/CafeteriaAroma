@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafeteria Aroma</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="logo.jpg" alt="Logo Cafeteria Aroma" class="logo-img">
+            <span>CAFETERIA AROMA</span>
+        </div>
+        <nav>
+            <a href="#inicio">INÍCIO</a>
+            <a href="#sobre">SOBRE</a>
+            <a href="#cardapio">CARDÁPIO</a>
+            <a href="#produtos">PRODUTOS</a>
+            <a href="#galeria">GALERIA</a>
+            <a href="#contato">CONTATO</a>
+            <span class="header-icons">🛒 <sup>2</sup></span>
+        </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+        <div class="hero-text">
+            <h1>O melhor café da cidade!</h1>
+            <p>Cafés especiais, feitos com amor e os melhores ingredientes para transformar o seu dia.</p>
+            <a href="#cardapio" class="btn">CONHEÇA NOSSO CARDÁPIO</a>
+        </div>
+        <div class="hero-img">
+            <img src="equipe.jpg" alt="Equipe da Cafeteria Aroma">
+        </div>
+    </section>
+
+    <section class="sobre" id="sobre">
+        <div class="sobre-img">
+            <img src="equipe.jpg" alt="Equipe da Cafeteria Aroma">
+        </div>
+        <div class="sobre-text">
+            <span class="tag">SOBRE NÓS</span>
+            <h2>Paixão por café e boas experiências</h2>
+            <p>A Cafeteria Aroma nasceu do amor pelo café e da vontade de oferecer momentos únicos para nossos clientes. Selecionamos os melhores grãos e preparamos cada bebida com cuidado e dedicação.</p>
+            <a href="#contato" class="btn">SAIBA MAIS</a>
+        </div>
+    </section>
+
+    <section class="cardapio" id="cardapio">
+        <span class="tag">CARDÁPIO</span>
+        <h2 style="font-size: 28px; margin-top: 5px;">Nossas Delícias</h2>
+
+        <div class="categories">
+            <div class="cat-card">
+                <div class="cat-icon">☕</div>
+                <h3>Cafés</h3>
+                <p>Grãos especiais e bebidas quentes</p>
+            </div>
+            <div class="cat-card">
+                <div class="cat-icon">🥤</div>
+                <h3>Bebidas Geladas</h3>
+                <p>Refrescantes e saborosas</p>
+            </div>
+            <div class="cat-card">
+                <div class="cat-icon">🍰</div>
+                <h3>Doces e Sobremesas</h3>
+                <p>Para adoçar seu dia</p>
+            </div>
+            <div class="cat-card">
+                <div class="cat-icon">🥐</div>
+                <h3>Salgados</h3>
+                <p>Opções deliciosas</p>
+            </div>
+            <div class="cat-card">
+                <div class="cat-icon">🎁</div>
+                <h3>Combos</h3>
+                <p>Promoções especiais</p>
+            </div>
+        </div>
+
+        <a href="#produtos" class="btn">VER CARDÁPIO COMPLETO</a>
+    </section>
+
+    <section class="produtos" id="produtos">
+        <span class="tag">DESTAQUES</span>
+        <h2 style="font-size: 28px; margin-top: 5px;">Mais Pedidos</h2>
+
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="cappuccino.jpg" alt="Cappuccino Tradicional">
+                <h4>Cappuccino Tradicional</h4>
+                <div class="price">R$ 12,90</div>
+                <button class="btn" style="font-size: 12px; padding: 8px 15px;">ADICIONAR</button>
+            </div>
+            <div class="product-card">
+                <img src="brownie.jpg" alt="Brownie com Sorvete">
+                <h4>Brownie com Sorvete</h4>
+                <div class="price">R$ 16,90</div>
+                <button class="btn" style="font-size: 12px; padding: 8px 15px;">ADICIONAR</button>
+            </div>
+            <div class="product-card">
+                <img src="iced-coffee.jpg" alt="Iced Coffee">
+                <h4>Iced Coffee</h4>
+                <div class="price">R$ 14,90</div>
+                <button class="btn" style="font-size: 12px; padding: 8px 15px;">ADICIONAR</button>
+            </div>
+            <div class="product-card">
+                <img src="pao-de-queijo.jpg" alt="Pão de Queijo">
+                <h4>Pão de Queijo</h4>
+                <div class="price">R$ 8,90</div>
+                <button class="btn" style="font-size: 12px; padding: 8px 15px;">ADICIONAR</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="galeria" id="galeria">
+        <div class="gallery-grid">
+            <img src="feedback1.jpg" alt="Feedback 1">
+            <img src="feedback2.jpg" alt="Feedback 2">
+            <img src="feedback3.jpg" alt="Feedback 3">
+            <img src="feedback4.jpg" alt="Feedback 4">
+        </div>
+        <div class="testimonial-card">
+            <span class="tag">DEPOIMENTOS</span>
+            <p>“Ambiente aconchegante, atendimento excelente e um café incrível! Adoramos as delícias daqui.”</p>
+            <div style="font-weight: bold; font-size: 13px; color: var(--muted);">— Juliana S.</div>
+            <div style="color: var(--secondary); margin-top: 5px;">⭐⭐⭐⭐⭐</div>
+        </div>
+    </section>
+
+    <section class="contato" id="contato">
+        <div class="form-container">
+            <h3 style="margin-bottom: 15px;">Entre em Contato</h3>
+            <form>
+                <input type="text" placeholder="Nome" class="input-group">
+                <input type="email" placeholder="E-mail" class="input-group">
+                <input type="text" placeholder="Assunto" class="input-group">
+                <textarea placeholder="Mensagem" rows="4" class="input-group"></textarea>
+                <button type="button" class="btn">ENVIAR MENSAGEM</button>
+            </form>
+        </div>
+        <div class="info-container">
+            <h3 style="margin-bottom: 15px;">Informações</h3>
+            <p>📍 Rua do Café, 123 - Centro - São Paulo/SP</p>
+            <p>📞 (11) 99999-9999</p>
+            <p>✉️ contato@cafearoma.com.br</p>
+            <p>🕒 Segunda a Sábado: 8h às 20h<br>🕒 Domingos e Feriados: 9h às 18h</p>
+        </div>
+        <div class="map-img">
+            <img src="torra-cafe.jpg" alt="Torra de Café">
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="logo-footer">
+                    <img src="logo.png" alt="Logo Cafeteria Aroma" class="logo-img-footer">
+                    <h4>CAFETERIA AROMA</h4>
+                </div>
+                <p style="font-size: 13px; color: var(--border);">Mais que café, momentos especiais.</p>
+                <div style="margin-top: 10px; font-size: 18px;">
+                    <a href="#">🌐</a> <a href="#">📸</a> <a href="#">💬</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>NAVEGAÇÃO</h4>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#cardapio">Cardápio</a></li>
+                    <li><a href="#produtos">Produtos</a></li>
+                    <li><a href="#galeria">Galeria</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>CATEGORIAS</h4>
+                <ul>
+                    <li><a href="#cardapio">Cafés</a></li>
+                    <li><a href="#cardapio">Bebidas Geladas</a></li>
+                    <li><a href="#cardapio">Doces e Sobremesas</a></li>
+                    <li><a href="#cardapio">Salgados</a></li>
+                    <li><a href="#cardapio">Combos</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>NEWSLETTER</h4>
+                <p style="font-size: 13px; color: var(--border);">Receba novidades e promoções!</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Seu melhor e-mail">
+                    <button class="btn" style="padding: 8px 12px; font-size: 12px;">ASSINAR</button>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2025 Cafeteria Aroma. Todos os direitos reservados.
+        </div>
+    </footer>
+
+</body>
+</html>
